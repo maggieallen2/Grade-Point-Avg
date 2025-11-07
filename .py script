@@ -1,0 +1,22 @@
+# Simple program to calculate a student's average grade safely
+
+# Function that keeps asking for a number until valid
+def get_float(prompt):
+    while True:
+        try:
+            return float(input(prompt))
+        except ValueError:
+            print("❌ Please enter a number, not a word!\n")
+
+# Get user input
+name = input("Enter your name: ")
+grade1 = get_float("Enter your first test grade: ")
+grade2 = get_float("Enter your second test grade: ")
+grade3 = get_float("Enter your third test grade: ")
+
+# Calculate average
+average = (grade1 + grade2 + grade3) / 3
+
+# Display result
+print(f"\nHi {name}!")
+print(f"Your average grade is: {round(average, 2)}")
